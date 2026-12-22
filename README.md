@@ -5,13 +5,13 @@ This project uses Microsoft Power BI to analyze college tuition, required fees, 
 
 The goal is to explore differences in college costs and provide insights into higher education affordability through interactive data visualizations.
 
-## Dashboard Preview
-![College Tuition & Affordability Dashboard](Documentation/College-Tuition-Dashboard.png)
-
 ## Key Performance Indicators
 - Average Tuition & Fees (2018–19): $15,810
 - Average Net Price (2017–18): $16,090
 - Institutions Analyzed: 3,536
+
+## Dashboard Preview
+![College Tuition & Affordability Dashboard](Documentation/College-Tuition-Dashboard.png)
 
 ## Dashboard Visualizations
 The dashboard includes four visualizations:
@@ -33,6 +33,15 @@ The dashboard includes four visualizations:
 - Data Cleaning and Transformation
 - Data Visualization
 - GitHub
+
+- ## Skills Demonstrated
+- Data cleaning and preparation
+- Data transformation using Power Query
+- Data modeling
+- Data aggregation and analysis
+- Data visualization
+- Dashboard design and layout
+- Analytical storytelling
 
 ## Project Structure
 ```text
