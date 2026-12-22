@@ -1,2 +1,51 @@
-# College-Tuition-Affordability-Analysis
-Power BI dashboard analyzing college tuition, fees, and net price across institution types and states.
+# College Tuition & Affordability Analysis
+
+## Project Overview
+This project uses Microsoft Power BI to analyze college tuition, required fees, and average net prices across different institution types and U.S. states.
+
+The goal is to explore differences in college costs and provide insights into higher education affordability through interactive data visualizations.
+
+## Dashboard Preview
+<!-- Add a screenshot of your completed Power BI dashboard here -->
+
+## Key Performance Indicators
+- Average Tuition & Fees (2018–19): $15,810
+- Average Net Price (2017–18): $16,090
+- Institutions Analyzed: 3,536
+
+## Dashboard Visualizations
+The dashboard includes four visualizations:
+
+1. Average Net Price by Institution Type
+2. Top 10 States by Average Tuition and Fees
+3. Average Tuition and Fees by Institution Type
+4. Top 10 States by Average Net Price
+
+## Key Findings
+- College costs vary across institution types and states.
+- Private nonprofit institutions generally have higher tuition and fees.
+- State-level comparisons reveal differences in tuition and net price.
+- Net price accounts for grant and scholarship aid, providing another perspective on college affordability.
+
+## Tools & Technologies
+- Microsoft Power BI Desktop
+- Power Query
+- Data Cleaning and Transformation
+- Data Visualization
+- GitHub
+
+## Project Structure
+```text
+College-Tuition-Affordability-Analysis/
+├── PowerBI_Project/
+├── Data/
+└── Documentation/
+```
+
+## Data Sources
+The datasets were provided as part of an Ivy Tech Community College course project.
+
+Tuition data represents the 2018–19 academic year, while net price data represents 2017–18.
+
+## Author
+Data Analytics Student | Ivy Tech Community College
